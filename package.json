@@ -26,5 +26,17 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-ralph-command.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-ralph-command#readme",
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ]
 }
